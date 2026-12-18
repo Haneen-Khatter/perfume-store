@@ -1,6 +1,9 @@
+/* ===== عام ===== */
 body { margin: 0; background: #FFF9F7; color: #3D3033; font-family: "Franklin Gothic Medium", Arial; }
 a { color: #3D3033; text-decoration: none; }
+img { max-width: 100%; }
 
+/* ===== Navbar ===== */
 .navbar { background: #FFFFFF; height: 50px; min-width: 1000px; padding: 0 25px; border-bottom: 1px solid #F0DDE1; }
 .logo { float: left; font-size: 32px; line-height: 46px; margin-right: 25px; }
 .search { float: left; width: 220px; height: 28px; margin-top: 10px; padding-left: 12px; background: #FFF9F7; border: 1px solid #F0DDE1; border-radius: 15px; }
@@ -14,15 +17,17 @@ a { color: #3D3033; text-decoration: none; }
 .menu a { display: block; padding: 0 15px; line-height: 45px; color: #8A7479; font-size: 14px; font-weight: normal; }
 .drop:hover .menu { display: block; }
 
+/* ===== Hero ===== */
 .hero { height: 470px; min-width: 1000px; padding-top: 130px; text-align: center; background-image: url("../imges/hero.jpg"); background-size: cover; background-position: center; }
 .hero h1 { width: 800px; margin: 0 auto 20px; font-size: 64px; line-height: 1.15; color: whitesmoke; }
-.hero p { width: 700px; margin: 0 auto 30px; font-size: 18px; letter-spacing: 2px; color: rgba(255, 255, 255, 0.505); }
+.hero p { width: 700px; margin: 0 auto 30px; font-size: 18px; letter-spacing: 2px; color: #FFFFFF; }
 .btn { display: inline-block; padding: 15px 22px; margin: 0 4px; background: #D9AEB8; color: #FFFFFF; font-size: 22px; border-radius: 15px; }
 .btn.light { background: #FFFFFF; color: #3D3033; }
-.btn:hover { background: #c461cf16; }
-    .btn.light:hover{background: rgba(255, 255, 255, 0.311);}      
-   
-.about { min-width: 1000px; height: 600px; padding: 60px 0 0; overflow: hidden; text-align: center; }
+.btn:hover { background: #C58F9D; }
+.btn.light:hover { background: #F0DDE1; }
+
+/* ===== About ===== */
+.about { min-width: 1000px; height: 600px; padding: 60px 0 0; box-sizing: border-box; overflow: hidden; text-align: center; }
 .about h2 { margin: 0; font-size: 34px; }
 .line { width: 100px; height: 2px; margin: 12px auto 50px; background: #D9AEB8; }
 .cards { width: 996px; margin: 0 auto; }
@@ -39,6 +44,7 @@ a { color: #3D3033; text-decoration: none; }
 .card:hover p { color: #3D3033; }
 .card a:hover { text-decoration: underline; }
 
+/* ===== Featured Works ===== */
 .works { min-width: 1000px; height: 600px; padding-top: 60px; overflow: hidden; text-align: center; background: #F5E6E8; }
 .works h2 { margin: 0; font-size: 34px; }
 .gallery { width: 996px; margin: 0 auto; }
@@ -51,6 +57,7 @@ a { color: #3D3033; text-decoration: none; }
 .over p { margin: 0 0 15px; font-size: 14px; font-weight: bold; color: #FFFFFF; }
 .over a { display: inline-block; width: 35px; line-height: 28px; margin: 0 3px; background: #FFFFFF; border-radius: 5px; }
 
+/* ===== What We Offer ===== */
 .offer { min-width: 1000px; height: 600px; padding-top: 60px; overflow: hidden; text-align: center; }
 .offer h2 { margin: 0; font-size: 34px; }
 
@@ -64,6 +71,7 @@ a { color: #3D3033; text-decoration: none; }
 .box:hover p { color: #3D3033; }
 .box .in { top: 50%; margin-top: -55px; }
 
+/* ===== Why Choose Us ===== */
 .why { width: 1000px; height: 600px; margin: 0 auto; overflow: hidden; }
 .text { float: left; width: 480px; padding-top: 120px; text-align: left; }
 .text h2 { margin: 0; font-size: 34px; }
@@ -76,6 +84,7 @@ a { color: #3D3033; text-decoration: none; }
 .dots span { display: inline-block; width: 12px; height: 12px; margin: 15px 5px 0; background: #D9AEB8; border-radius: 50%; }
 .dots span:hover { background: #C58F9D; }
 
+/* ===== Stats ===== */
 .stats { height: 600px; min-width: 1000px; padding-top: 200px; box-sizing: border-box; }
 .band { height: 200px; padding-top: 55px; box-sizing: border-box; text-align: center; background-image: linear-gradient(rgba(61, 48, 51, 0.6), rgba(61, 48, 51, 0.6)), url("../imges/stats.jpg"); background-size: cover; background-position: center; }
 .stat { display: inline-block; width: 200px; color: #FFFFFF; }
@@ -83,6 +92,7 @@ a { color: #3D3033; text-decoration: none; }
 .stat h3 { margin: 5px 0; font-size: 22px; }
 .stat p { margin: 0; font-size: 14px; font-weight: bold; }
 
+/* ===== Pricing ===== */
 .pricing { min-width: 1000px; height: 600px; padding-top: 60px; box-sizing: border-box; text-align: center; }
 .pricing h2 { margin: 0; font-size: 34px; }
 .plans { width: 900px; margin: 0 auto; }
@@ -99,8 +109,7 @@ a { color: #3D3033; text-decoration: none; }
 .buy { display: inline-block; padding: 5px 20px; margin-top: 5px; font-size: 13px; background: #FFFFFF; border: 1px solid #D9AEB8; border-radius: 5px; }
 .buy:hover { background: #D9AEB8; }
 
-
-
+/* ===== Voices ===== */
 .voices { height: 600px; min-width: 1000px; padding-top: 200px; box-sizing: border-box; }
 .strip { height: 200px; padding: 45px 0 0 100px; box-sizing: border-box; background-image: linear-gradient(rgba(61, 48, 51, 0.6), rgba(61, 48, 51, 0.6)), url("../imges/voices.jpg"); background-size: cover; background-position: center; }
 
@@ -110,6 +119,7 @@ a { color: #3D3033; text-decoration: none; }
 .person h4 { margin: 3px 0 10px; font-size: 14px; color: #E8C8D0; }
 .person p { margin: 0; font-size: 11px; font-weight: bold; }
 
+/* ===== Our Team ===== */
 .team { min-width: 1000px; height: 600px; padding-top: 60px; box-sizing: border-box; text-align: center; }
 .team h2 { margin: 0; font-size: 34px; }
 .members { width: 900px; margin: 0 auto; }
@@ -130,7 +140,7 @@ a { color: #3D3033; text-decoration: none; }
 .member:hover .social { display: block; }
 .social a { display: block; line-height: 28px; font-size: 12px; font-weight: bold; color: #FFFFFF; }
 
-
+/* ===== Recent News ===== */
 .news { min-width: 1000px; height: 600px; padding-top: 60px; box-sizing: border-box; text-align: center; }
 .news h2 { margin: 0; font-size: 34px; }
 .posts { width: 900px; margin: 0 auto; }
@@ -149,10 +159,70 @@ a { color: #3D3033; text-decoration: none; }
 .post a { font-size: 11px; font-weight: bold; }
 .post a:hover { text-decoration: underline; }
 
-
+/* ===== Footer ===== */
 .footer { min-width: 1000px; height: 200px; padding-top: 10px; box-sizing: border-box; text-align: center; background: #F5E6E8; }
 .footer img { width: 105px; height: 85px; }
 .icons { margin: 8px 0; }
 .icons a { display: inline-block; width: 36px; line-height: 36px; margin: 0 2px; font-size: 13px; font-weight: bold; color: #FFFFFF; background: #D9AEB8; border-radius: 50%; }
 .icons a:hover { background: #C58F9D; }
 .footer p { margin: 0; font-size: 10px; font-weight: bold; color: #8A7479; }
+
+
+/* ================================================= */
+/* ============ الموبايل (شاشة أصغر من 800px) ====== */
+/* ================================================= */
+@media (max-width: 800px) {
+
+  /* كل الأقسام: نشيل العرض الثابت والارتفاع الثابت */
+  .navbar, .hero, .about, .works, .offer, .stats, .pricing, .voices, .team, .news, .footer { min-width: 0; height: auto; }
+  .about, .works, .offer, .pricing, .team, .news { padding-bottom: 40px; }
+
+  /* Navbar: كل حاجة تحت بعض في النص */
+  .navbar { padding: 10px 0; text-align: center; }
+  .logo, .search, .links { float: none; }
+  .logo { display: block; margin: 0; }
+  .search { display: block; margin: 8px auto; }
+  .links { line-height: 34px; }
+  .links a, .drop { float: none; display: inline-block; margin: 0 8px; }
+  .menu { left: 0; }
+
+  /* Hero */
+  .hero { padding: 70px 15px 60px; }
+  .hero h1 { width: auto; font-size: 34px; }
+  .hero p { width: auto; font-size: 14px; letter-spacing: 1px; }
+
+  /* العناصر المتجاورة: تبقى واحدة تحت التانية */
+  .cards, .gallery, .plans, .members, .posts { width: auto; }
+  .card, .work, .box, .plan, .member, .post { float: none; width: 85%; margin: 0 auto 20px; }
+  .card { box-sizing: border-box; }
+
+  /* Works: الصورة تملا عرض الكارت */
+  .work { height: auto; }
+  .work img, .over { width: 100%; }
+
+  /* Offer */
+  .box { height: auto; }
+  .box .in { top: 0; margin-top: 0; }
+
+  /* Why */
+  .why { width: auto; height: auto; overflow: visible; }
+  .text, .pic { float: none; width: auto; padding: 40px 20px 0; }
+  .text .line { margin: 12px auto 30px; }
+  .pic img { width: 100%; height: auto; }
+
+  /* Stats */
+  .stats { padding-top: 40px; }
+  .band { height: auto; padding: 30px 0; }
+  .stat { width: 45%; margin-bottom: 15px; }
+
+  /* Voices */
+  .voices { padding-top: 40px; }
+  .strip { height: auto; padding: 30px 20px; }
+  .person { float: none; width: auto; height: auto; margin: 0 0 25px; }
+
+  /* Team: الأيقونات الاجتماعية تظهر دايمًا لأن مفيش hover في الموبايل */
+  .member { height: auto; padding-bottom: 20px; }
+
+  /* Footer */
+  .footer { padding-bottom: 20px; }
+}
