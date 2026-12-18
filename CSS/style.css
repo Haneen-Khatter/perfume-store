@@ -20,7 +20,7 @@ img { max-width: 100%; }
 /* ===== Hero ===== */
 .hero { height: 470px; min-width: 1000px; padding-top: 130px; text-align: center; background-image: url("../imges/hero.jpg"); background-size: cover; background-position: center; }
 .hero h1 { width: 800px; margin: 0 auto 20px; font-size: 64px; line-height: 1.15; color: whitesmoke; }
-.hero p { width: 700px; margin: 0 auto 30px; font-size: 18px; letter-spacing: 2px; color: #FFFFFF; }
+.hero p { width: 700px; margin: 0 auto 30px; font-size: 18px; letter-spacing: 2px; color: #ffffffad; }
 .btn { display: inline-block; padding: 15px 22px; margin: 0 4px; background: #D9AEB8; color: #FFFFFF; font-size: 22px; border-radius: 15px; }
 .btn.light { background: #FFFFFF; color: #3D3033; }
 .btn:hover { background: #C58F9D; }
